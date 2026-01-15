@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEATHER APP</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="weather-app">
+        <form action="#" class="form" onsubmit="getWeatherData() ">
+            <input id="input" type="text" placeholder="Enter city name">
+            <button><img
+                    src="https://images.rawpixel.com/image_png_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L3JtNTMzLWljb24tMjlfMS5wbmc.png"
+                    alt="."></button>
+        </form>
+        <h5 id="city">City Name</h5>
+        <h1  id="temp">Temperature</h1>
+        <h3 id="condition" >Condition</h3>
+
+        <div class="weather-details">
+            <div class="weather-details-container">
+                <img src="./images/wind_speed_image-removebg-preview.png" alt="">
+                <div>
+                    <span>Wind Speed</span>
+                    <h6 id="Wind-Speed">--</h6>
+                </div>
+            </div>
+            <div class="weather-details-container">
+                <img src="./images/humidity_logo-removebg-preview.png" alt="">
+                <div>
+                    <span>Humidity</span>
+                    <h6 id="Humidity">--</h6>
+                </div>
+            </div>
+            <div class="weather-details-container">
+                <img src="./images/air_pressure_logo-removebg-preview.png" alt="">
+                <div>
+                    <span>Pressure</span>
+                    <h6 id="Pressure">--</h6>
+                </div>
+            </div>
+            <div class="weather-details-container">
+                <img src="./images/UV_rays_logo-removebg-preview.png" alt="">
+                <div>
+                    <span>UV rays</span>
+                    <h6 id="UV-rays">--</h6>
+                </div>
+            </div>
+
+
+
+        </div>
+
+
+
+
+    </div>
+
+
+
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
